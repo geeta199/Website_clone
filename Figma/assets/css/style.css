@@ -1,0 +1,90 @@
+body{
+    margin:0px;
+    padding: 0px;
+}
+.navbar{
+    background-color: #1F1F1F;
+}
+
+.nav{
+    background-color: #1F1F1F;
+}
+.text{
+    padding: 30px;
+    font-weight: 600;
+    font: playfair Display;
+    font-style: SemiBold;
+    size: 36px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-align: center;
+    margin-top: auto;
+}
+
+.title{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    column-gap: 1.6rem;
+    
+}
+
+.title::before, .title::after{
+    content: "";
+    height: 2px;
+    background-color: #000;
+    display: block;
+}
+.button{
+    background-color: rgba(119,0,21,1);
+}
+/* .group_icon{
+    background-color: rgba(245,244,242,1);
+} */
+
+.image1{
+    width: 60px;
+    
+}
+
+/* @keyframes spin{
+    from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+} */
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown i {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background: white;
+    width: 150px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    border-radius: 5px;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.dropdown-menu a:hover {
+    background: #f1f1f1;
+}
